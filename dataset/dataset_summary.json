@@ -1,0 +1,13 @@
+{
+  "total_artifacts": 25,
+  "frameworks": {
+    "flexo": 17,
+    "gitm": 8
+  },
+  "artifacts_with_disassembly": 23,
+  "artifacts_with_associated_source": 6,
+  "artifacts_with_passed_emulator_tests": 20,
+  "representation_files": 33,
+  "shared_support_files": 3,
+  "missing_binary_files": 0
+}

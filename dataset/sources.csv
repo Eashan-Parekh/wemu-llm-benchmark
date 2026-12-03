@@ -1,0 +1,6 @@
+source_id,framework,source_type,title,authors,year,url,relationship_to_dataset,provenance_status
+WEMU-PAPER,WeMu,Research paper,WeMu: Effective and Scalable Emulation of Microarchitectural Weird Machines,Dries Vanspauwen; Lesly-Ann Daniel; Jo Van Bulck,2026,https://uasc.cc/proceedings26/uasc26-vanspauwen.pdf,Describes the emulator and its evaluation,Confirmed in repository README
+WEMU-REPO,WeMu,Code repository,WeMu,Dries Vanspauwen; Lesly-Ann Daniel; Jo Van Bulck,2026,https://github.com/driesvanspauwen/wemu,Repository containing the binaries and tests,Confirmed from local Git remote
+FLEXO-PAPER,Flexo,Research paper,Bending Microarchitectural Weird Machines Towards Practicality,Ping-Lun Wang; Riccardo Paccagnella; Riad S. Wahby; Fraser Brown,2024,https://www.usenix.org/conference/usenixsecurity24/presentation/wang-ping-lun,Original research framework cited by WeMu,Confirmed in repository README
+FLEXO-REPO,Flexo,Code repository,Flexo,,,https://github.com/joeywang4/Flexo,Candidate original artifact repository; relationship to each local binary still needs tracing,Source lead
+GITM-PAPER,GITM,Research paper,The Ghost Is the Machine: Weird Machines in Transient Execution,Ping-Lun Wang; Fraser Brown; Riad S. Wahby,2023,https://wootconference.org/papers/woot23-paper10.pdf,Original research framework cited by WeMu,Confirmed in repository README

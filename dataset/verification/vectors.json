@@ -1,0 +1,3057 @@
+{
+ "seed": 20261127,
+ "alu_c_vs_verilog_transliteration": {
+  "combinations": 16384,
+  "disagreements": 0
+ },
+ "vectors": [
+  {
+   "vector_id": "AND-00",
+   "artifact_id": "FLEXO-AND",
+   "inputs": {
+    "in1": 0,
+    "in2": 0
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_and",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "AND-01",
+   "artifact_id": "FLEXO-AND",
+   "inputs": {
+    "in1": 0,
+    "in2": 1
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_and",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "AND-10",
+   "artifact_id": "FLEXO-AND",
+   "inputs": {
+    "in1": 1,
+    "in2": 0
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_and",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "AND-11",
+   "artifact_id": "FLEXO-AND",
+   "inputs": {
+    "in1": 1,
+    "in2": 1
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_and",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "XOR-00",
+   "artifact_id": "FLEXO-XOR",
+   "inputs": {
+    "in1": 0,
+    "in2": 0
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_xor",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "XOR-01",
+   "artifact_id": "FLEXO-XOR",
+   "inputs": {
+    "in1": 0,
+    "in2": 1
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_xor",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "XOR-10",
+   "artifact_id": "FLEXO-XOR",
+   "inputs": {
+    "in1": 1,
+    "in2": 0
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_xor",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "XOR-11",
+   "artifact_id": "FLEXO-XOR",
+   "inputs": {
+    "in1": 1,
+    "in2": 1
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_xor",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-000",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 0,
+    "in2": 0,
+    "sel": 0
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-001",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 0,
+    "in2": 0,
+    "sel": 1
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-010",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 0,
+    "in2": 1,
+    "sel": 0
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-011",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 0,
+    "in2": 1,
+    "sel": 1
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-100",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 1,
+    "in2": 0,
+    "sel": 0
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-101",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 1,
+    "in2": 0,
+    "sel": 1
+   },
+   "expected": {
+    "out": 0
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-110",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 1,
+    "in2": 1,
+    "sel": 0
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "MUX-111",
+   "artifact_id": "FLEXO-MUX",
+   "inputs": {
+    "in1": 1,
+    "in2": 1,
+    "sel": 1
+   },
+   "expected": {
+    "out": 1
+   },
+   "expected_source": "verifier lambda in src/unit_tests.py::test_flexo_mux",
+   "checks": [
+    {
+     "name": "textbook definition (assistant-written)",
+     "kind": "definition",
+     "agrees": true,
+     "value": {
+      "out": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "SHA1R-FIPS-T0",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0x67452301",
+     "0xefcdab89",
+     "0x98badcfe",
+     "0x10325476",
+     "0xc3d2e1f0"
+    ],
+    "w": "0x61626380"
+   },
+   "expected": {
+    "state": [
+     "0x0116fc33",
+     "0x67452301",
+     "0x7bf36ae2",
+     "0x98badcfe",
+     "0x10325476"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "NIST SHA-1 example, message 'abc', csrc.nist.gov/csrc/media/projects/cryptographic-standards-and-guidelines/documents/examples/sha1.pdf",
+     "kind": "published",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x0116fc33",
+       "0x67452301",
+       "0x7bf36ae2",
+       "0x98badcfe",
+       "0x10325476"
+      ]
+     }
+    },
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x0116fc33",
+       "0x67452301",
+       "0x7bf36ae2",
+       "0x98badcfe",
+       "0x10325476"
+      ]
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "SHA1R-FIPS-T1",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0x0116fc33",
+     "0x67452301",
+     "0x7bf36ae2",
+     "0x98badcfe",
+     "0x10325476"
+    ],
+    "w": "0x00000000"
+   },
+   "expected": {
+    "state": [
+     "0x8990536d",
+     "0x0116fc33",
+     "0x59d148c0",
+     "0x7bf36ae2",
+     "0x98badcfe"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "NIST SHA-1 example, message 'abc', csrc.nist.gov/csrc/media/projects/cryptographic-standards-and-guidelines/documents/examples/sha1.pdf",
+     "kind": "published",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x8990536d",
+       "0x0116fc33",
+       "0x59d148c0",
+       "0x7bf36ae2",
+       "0x98badcfe"
+      ]
+     }
+    },
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x8990536d",
+       "0x0116fc33",
+       "0x59d148c0",
+       "0x7bf36ae2",
+       "0x98badcfe"
+      ]
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "SHA1R-FIPS-T15",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0x196bee77",
+     "0x9128f695",
+     "0x1181ed99",
+     "0x18c623f9",
+     "0x7ef6a7a2"
+    ],
+    "w": "0x00000018"
+   },
+   "expected": {
+    "state": [
+     "0x20bdd62f",
+     "0x196bee77",
+     "0x644a3da5",
+     "0x1181ed99",
+     "0x18c623f9"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "NIST SHA-1 example, message 'abc', csrc.nist.gov/csrc/media/projects/cryptographic-standards-and-guidelines/documents/examples/sha1.pdf",
+     "kind": "published",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x20bdd62f",
+       "0x196bee77",
+       "0x644a3da5",
+       "0x1181ed99",
+       "0x18c623f9"
+      ]
+     }
+    },
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x20bdd62f",
+       "0x196bee77",
+       "0x644a3da5",
+       "0x1181ed99",
+       "0x18c623f9"
+      ]
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "SHA1R-ZERO",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0x00000000",
+     "0x00000000",
+     "0x00000000",
+     "0x00000000",
+     "0x00000000"
+    ],
+    "w": "0x00000000"
+   },
+   "expected": {
+    "state": [
+     "0x5a827999",
+     "0x00000000",
+     "0x00000000",
+     "0x00000000",
+     "0x00000000"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x5a827999",
+       "0x00000000",
+       "0x00000000",
+       "0x00000000",
+       "0x00000000"
+      ]
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "SHA1R-ONES",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff"
+    ],
+    "w": "0xffffffff"
+   },
+   "expected": {
+    "state": [
+     "0x5a827995",
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x5a827995",
+       "0xffffffff",
+       "0xffffffff",
+       "0xffffffff",
+       "0xffffffff"
+      ]
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "SHA1R-RAND1",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0x0971b7c4",
+     "0x97b1165f",
+     "0x42f8eda1",
+     "0xd13c513a",
+     "0x4d645fa6"
+    ],
+    "w": "0x8a831817"
+   },
+   "expected": {
+    "state": [
+     "0xa35d2ef8",
+     "0x0971b7c4",
+     "0xe5ec4597",
+     "0x42f8eda1",
+     "0xd13c513a"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0xa35d2ef8",
+       "0x0971b7c4",
+       "0xe5ec4597",
+       "0x42f8eda1",
+       "0xd13c513a"
+      ]
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "SHA1R-RAND2",
+   "artifact_id": "FLEXO-SHA1-ROUND",
+   "inputs": {
+    "state": [
+     "0xd67e4d92",
+     "0x25abd89b",
+     "0x2abc5619",
+     "0x48a7c825",
+     "0x64c184fa"
+    ],
+    "w": "0x3cbb7daa"
+   },
+   "expected": {
+    "state": [
+     "0x34757ed4",
+     "0xd67e4d92",
+     "0xc96af626",
+     "0x2abc5619",
+     "0x48a7c825"
+    ]
+   },
+   "expected_source": "src/tests/ref/sha1_round/sha1_round.c via ref_sha1_round(round_num=0)",
+   "checks": [
+    {
+     "name": "FIPS 180 round formula (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "state": [
+       "0x34757ed4",
+       "0xd67e4d92",
+       "0xc96af626",
+       "0x2abc5619",
+       "0x48a7c825"
+      ]
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "AESR-FIPS-R1",
+   "artifact_id": "FLEXO-AES-ROUND",
+   "inputs": {
+    "input": "193de3bea0f4e22b9ac68d2ae9f84808",
+    "round_key": "a0fafe1788542cb123a339392a6c7605"
+   },
+   "expected": {
+    "output": "a49c7ff2689f352b6b5bea43026a5049"
+   },
+   "expected_source": "src/tests/ref/aes_round/aes_round.c via ref_aes_round",
+   "checks": [
+    {
+     "name": "FIPS 197 (2001) Appendix B round 1 and Appendix A.1 words w4-w7, nvlpubs.nist.gov/nistpubs/fips/nist.fips.197.pdf",
+     "kind": "published",
+     "agrees": true,
+     "value": {
+      "output": "a49c7ff2689f352b6b5bea43026a5049"
+     }
+    },
+    {
+     "name": "FIPS 197 round (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "output": "a49c7ff2689f352b6b5bea43026a5049"
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "AESR-ZERO",
+   "artifact_id": "FLEXO-AES-ROUND",
+   "inputs": {
+    "input": "00000000000000000000000000000000",
+    "round_key": "00000000000000000000000000000000"
+   },
+   "expected": {
+    "output": "63636363636363636363636363636363"
+   },
+   "expected_source": "src/tests/ref/aes_round/aes_round.c via ref_aes_round",
+   "checks": [
+    {
+     "name": "FIPS 197 round (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "output": "63636363636363636363636363636363"
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "AESR-RAND1",
+   "artifact_id": "FLEXO-AES-ROUND",
+   "inputs": {
+    "input": "f252e4f360e75cf1e4789e44d1baa9ec",
+    "round_key": "bf942716016fc1cb3d49662909c8e976"
+   },
+   "expected": {
+    "output": "d4fd658ebbbf07d520c9d15624336e48"
+   },
+   "expected_source": "src/tests/ref/aes_round/aes_round.c via ref_aes_round",
+   "checks": [
+    {
+     "name": "FIPS 197 round (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "output": "d4fd658ebbbf07d520c9d15624336e48"
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "AESR-RAND2",
+   "artifact_id": "FLEXO-AES-ROUND",
+   "inputs": {
+    "input": "969dbd0835d2d6f46302d5ea8c14ec29",
+    "round_key": "1ce9d3be9f2c3a34034d730afe759595"
+   },
+   "expected": {
+    "output": "45a804f2cf2d0c4c3e685cf9a52bca84"
+   },
+   "expected_source": "src/tests/ref/aes_round/aes_round.c via ref_aes_round",
+   "checks": [
+    {
+     "name": "FIPS 197 round (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "output": "45a804f2cf2d0c4c3e685cf9a52bca84"
+     }
+    }
+   ],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "SIMON-RECALLED-STD",
+   "artifact_id": "FLEXO-SIMON32",
+   "inputs": {
+    "input": "65656877",
+    "key": "1918111009080100"
+   },
+   "expected": {
+    "output": "c69be9bb"
+   },
+   "expected_source": "src/tests/ref/simon32/simon32.c via ref_simon32",
+   "checks": [
+    {
+     "name": "Simon32/64 vector RECALLED from assistant memory; NOT verified against any retrieved source",
+     "kind": "unverified_recall",
+     "agrees": true,
+     "value": {
+      "output": "c69be9bb"
+     }
+    }
+   ],
+   "note": "input recalled from the Simon32/64 standard vector (unverified)"
+  },
+  {
+   "vector_id": "SIMON-ZERO",
+   "artifact_id": "FLEXO-SIMON32",
+   "inputs": {
+    "input": "00000000",
+    "key": "0000000000000000"
+   },
+   "expected": {
+    "output": "5ae828ec"
+   },
+   "expected_source": "src/tests/ref/simon32/simon32.c via ref_simon32",
+   "checks": [],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "SIMON-RAND1",
+   "artifact_id": "FLEXO-SIMON32",
+   "inputs": {
+    "input": "3bc372fe",
+    "key": "19c2cdbdf9f53ca6"
+   },
+   "expected": {
+    "output": "0aaca75a"
+   },
+   "expected_source": "src/tests/ref/simon32/simon32.c via ref_simon32",
+   "checks": [],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "SIMON-RAND2",
+   "artifact_id": "FLEXO-SIMON32",
+   "inputs": {
+    "input": "3c1a797d",
+    "key": "f7e19426dfb49db7"
+   },
+   "expected": {
+    "output": "827eab17"
+   },
+   "expected_source": "src/tests/ref/simon32/simon32.c via ref_simon32",
+   "checks": [],
+   "note": "input chosen by assistant (seed 20261127 for RAND cases)"
+  },
+  {
+   "vector_id": "ALU-c21-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 21
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '0' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c63-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 63
+   },
+   "expected": {
+    "out6": 1,
+    "result": 1,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 1,
+      "result": 1,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '1' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c23-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 23
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '-1' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 15
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c12-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 12
+   },
+   "expected": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 5,
+      "result": 5,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 5
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c03-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 3
+   },
+   "expected": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 3,
+      "result": 3,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 3
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c44-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 44
+   },
+   "expected": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 42,
+      "result": 10,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '!x' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 10
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c35-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 35
+   },
+   "expected": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 44,
+      "result": 12,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '!y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 12
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c60-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 60
+   },
+   "expected": {
+    "out6": 43,
+    "result": 11,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 43,
+      "result": 11,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '-x' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 11
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c51-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 51
+   },
+   "expected": {
+    "out6": 45,
+    "result": 13,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 45,
+      "result": 13,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning '-y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 13
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c62-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 62
+   },
+   "expected": {
+    "out6": 6,
+    "result": 6,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 6,
+      "result": 6,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x+1' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 6
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c59-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 59
+   },
+   "expected": {
+    "out6": 4,
+    "result": 4,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 4,
+      "result": 4,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'y+1' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 4
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c28-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 28
+   },
+   "expected": {
+    "out6": 4,
+    "result": 4,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 4,
+      "result": 4,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x-1' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 4
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c19-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 19
+   },
+   "expected": {
+    "out6": 2,
+    "result": 2,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 2,
+      "result": 2,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'y-1' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 2
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c16-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 16
+   },
+   "expected": {
+    "out6": 40,
+    "result": 8,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 40,
+      "result": 8,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x+y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 8
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c50-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 50
+   },
+   "expected": {
+    "out6": 2,
+    "result": 2,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 2,
+      "result": 2,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x-y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 2
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c56-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 56
+   },
+   "expected": {
+    "out6": 46,
+    "result": 14,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 46,
+      "result": 14,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'y-x' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 14
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c00-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 0
+   },
+   "expected": {
+    "out6": 1,
+    "result": 1,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 1,
+      "result": 1,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x&y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c42-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 42
+   },
+   "expected": {
+    "out6": 7,
+    "result": 7,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 7,
+      "result": 7,
+      "zr": 0,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x|y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 7
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c16-x15-y01",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 15,
+    "y": 1,
+    "control": 16
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x+y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c16-x07-y01",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 7,
+    "y": 1,
+    "control": 16
+   },
+   "expected": {
+    "out6": 40,
+    "result": 8,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 40,
+      "result": 8,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x+y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 8
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c00-x15-y15",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 15,
+    "y": 15,
+    "control": 0
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    },
+    {
+     "name": "4-bit arithmetic meaning 'x&y' (Hack naming is inferred)",
+     "kind": "inferred_meaning",
+     "agrees": true,
+     "value": {
+      "result": 15
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c01-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 1
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c02-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 2
+   },
+   "expected": {
+    "out6": 2,
+    "result": 2,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 2,
+      "result": 2,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c04-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 4
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c05-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 5
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c06-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 6
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c07-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 7
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c08-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 8
+   },
+   "expected": {
+    "out6": 4,
+    "result": 4,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 4,
+      "result": 4,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c09-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 9
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c10-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 10
+   },
+   "expected": {
+    "out6": 40,
+    "result": 8,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 40,
+      "result": 8,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c11-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 11
+   },
+   "expected": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 44,
+      "result": 12,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c13-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 13
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c14-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 14
+   },
+   "expected": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 42,
+      "result": 10,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c15-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 15
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c17-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 17
+   },
+   "expected": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 3,
+      "result": 3,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c18-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 18
+   },
+   "expected": {
+    "out6": 45,
+    "result": 13,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 45,
+      "result": 13,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c20-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 20
+   },
+   "expected": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 5,
+      "result": 5,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c22-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 22
+   },
+   "expected": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 42,
+      "result": 10,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c24-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 24
+   },
+   "expected": {
+    "out6": 1,
+    "result": 1,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 1,
+      "result": 1,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c25-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 25
+   },
+   "expected": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 44,
+      "result": 12,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c26-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 26
+   },
+   "expected": {
+    "out6": 6,
+    "result": 6,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 6,
+      "result": 6,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c27-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 27
+   },
+   "expected": {
+    "out6": 43,
+    "result": 11,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 43,
+      "result": 11,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c29-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 29
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c30-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 30
+   },
+   "expected": {
+    "out6": 41,
+    "result": 9,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 41,
+      "result": 9,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c31-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 31
+   },
+   "expected": {
+    "out6": 46,
+    "result": 14,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 46,
+      "result": 14,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c32-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 32
+   },
+   "expected": {
+    "out6": 46,
+    "result": 14,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 46,
+      "result": 14,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c33-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 33
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c34-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 34
+   },
+   "expected": {
+    "out6": 45,
+    "result": 13,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 45,
+      "result": 13,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c36-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 36
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c37-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 37
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c38-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 38
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c39-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 39
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c40-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 40
+   },
+   "expected": {
+    "out6": 43,
+    "result": 11,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 43,
+      "result": 11,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c41-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 41
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c43-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 43
+   },
+   "expected": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 3,
+      "result": 3,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c45-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 45
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c46-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 46
+   },
+   "expected": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 5,
+      "result": 5,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c47-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 47
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c48-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 48
+   },
+   "expected": {
+    "out6": 7,
+    "result": 7,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 7,
+      "result": 7,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c49-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 49
+   },
+   "expected": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 44,
+      "result": 12,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c52-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 52
+   },
+   "expected": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 42,
+      "result": 10,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c53-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 53
+   },
+   "expected": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 47,
+      "result": 15,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c54-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 54
+   },
+   "expected": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 5,
+      "result": 5,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c55-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 55
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c57-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 57
+   },
+   "expected": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 3,
+      "result": 3,
+      "zr": 0,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c58-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 58
+   },
+   "expected": {
+    "out6": 41,
+    "result": 9,
+    "zr": 0,
+    "ng": 1
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 41,
+      "result": 9,
+      "zr": 0,
+      "ng": 1
+     }
+    }
+   ],
+   "note": ""
+  },
+  {
+   "vector_id": "ALU-c61-x05-y03",
+   "artifact_id": "FLEXO-ALU",
+   "inputs": {
+    "x": 5,
+    "y": 3,
+    "control": 61
+   },
+   "expected": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "expected_source": "src/tests/ref/alu/alu.c via ref_alu, masked to 6 bits",
+   "checks": [
+    {
+     "name": "ALU.v transliteration (assistant-written)",
+     "kind": "reimplementation",
+     "agrees": true,
+     "value": {
+      "out6": 16,
+      "result": 0,
+      "zr": 1,
+      "ng": 0
+     }
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

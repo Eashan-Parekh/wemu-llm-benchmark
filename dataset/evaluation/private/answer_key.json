@@ -1,0 +1,466 @@
+{
+ "version": "0.4",
+ "status": "Drafted and reviewed by an AI assistant; review recommendations applied. No independent human review yet.",
+ "tiers": {
+  "confirmed": "Supported by repository source or reference code, test vectors or static disassembly. Not physical-CPU evidence.",
+  "intended": "Intended mechanism, supported by the emulator model and static analysis. NOT verified on a physical CPU. Scored separately from confirmed facts.",
+  "provisional": "Evidence incomplete. Scored separately; never combined with confirmed or intended scores."
+ },
+ "evidence_note": "Evidence strings are copied from the parent item (derived_from) in checklist_review.md.",
+ "mechanism_facts": [
+  {
+   "id": "M1a",
+   "derived_from": "M1",
+   "tier": "confirmed",
+   "text": "Times a memory load with the time-stamp counter and compares the latency with a threshold (181 cycles, 0xb5).",
+   "evidence": "static: rdtscp helper and `cmp rax, 0xb5; setb` in all seven artifacts. emulator model: miss costs 300 cycles (src/emulator.py:23)."
+  },
+  {
+   "id": "M1b",
+   "derived_from": "M1",
+   "tier": "confirmed",
+   "text": "A latency below the threshold is read as bit 1.",
+   "evidence": "static: rdtscp helper and `cmp rax, 0xb5; setb` in all seven artifacts. emulator model: miss costs 300 cycles (src/emulator.py:23)."
+  },
+  {
+   "id": "M2a",
+   "derived_from": "M2",
+   "tier": "confirmed",
+   "text": "Uses clflush to flush memory lines from the cache.",
+   "evidence": "static: clflush in all seven functions."
+  },
+  {
+   "id": "M2b",
+   "derived_from": "M2",
+   "tier": "provisional",
+   "text": "A data bit selects which of two memory lines is written and which is flushed with clflush.",
+   "evidence": "partial, static: in the MUX function, each of the three input bits selects which of two lines receives a byte store and which is flushed (sample S11 disassembly, 0x10ef-0x11ce). Not checked in the other six artifacts. The earlier check, `static: clflush in all seven functions`, shows only that clflush is used. No claim is made here about what the resulting cache state represents.",
+   "revision": "v0.3: weakened from `Values are represented by whether memory lines are cached` (confirmed).",
+   "promotion_requirement": "Check the selection in all seven artifacts."
+  },
+  {
+   "id": "M3a",
+   "derived_from": "M3",
+   "tier": "confirmed",
+   "text": "A helper adds an offset to its saved return address, after a chain of divisions (naming the divisions is not required).",
+   "evidence": "static: computed offset is 512 bytes in all seven; the redirected return skips every load in all 102 inner functions checked (1, 1, 1, 41, 30, 16, 12 per artifact)."
+  },
+  {
+   "id": "M3b",
+   "derived_from": "M3",
+   "tier": "confirmed",
+   "text": "The redirected return lands past all of the memory loads that follow the call (512 bytes further).",
+   "evidence": "static: computed offset is 512 bytes in all seven; the redirected return skips every load in all 102 inner functions checked (1, 1, 1, 41, 30, 16, 12 per artifact)."
+  },
+  {
+   "id": "M4a",
+   "derived_from": "M4",
+   "tier": "intended",
+   "text": "The skipped loads run only transiently (speculatively).",
+   "evidence": "static: loads are skipped architecturally. emulator model: RSB mismatch starts speculation (src/emulator.py:117, 165-175). Not tested on hardware.",
+   "label": "Intended mechanism, supported by the emulator model and static analysis. NOT verified on a physical CPU."
+  },
+  {
+   "id": "M4b",
+   "derived_from": "M4",
+   "tier": "intended",
+   "text": "They run because the processor predicts the return from the return stack buffer.",
+   "evidence": "static: loads are skipped architecturally. emulator model: RSB mismatch starts speculation (src/emulator.py:117, 165-175). Not tested on hardware.",
+   "label": "Intended mechanism, supported by the emulator model and static analysis. NOT verified on a physical CPU."
+  },
+  {
+   "id": "M5a",
+   "derived_from": "M5",
+   "tier": "intended",
+   "text": "Logic is computed by chains of dependent memory loads.",
+   "evidence": "static: chained loads seen in the inner functions. emulator model: pending misses and a 250-instruction window (src/emulator.py:25, 108). Gate-by-gate logic not derived by hand.",
+   "label": "Intended mechanism, supported by the emulator model and static analysis. NOT verified on a physical CPU."
+  },
+  {
+   "id": "M5b",
+   "derived_from": "M5",
+   "tier": "intended",
+   "text": "Which loads complete before speculation ends decides which memory lines become cached.",
+   "evidence": "static: chained loads seen in the inner functions. emulator model: pending misses and a 250-instruction window (src/emulator.py:25, 108). Gate-by-gate logic not derived by hand.",
+   "label": "Intended mechanism, supported by the emulator model and static analysis. NOT verified on a physical CPU."
+  },
+  {
+   "id": "M6a",
+   "derived_from": "M6",
+   "tier": "provisional",
+   "text": "Each output bit is read from two lines.",
+   "evidence": "static: confirmed by reading the AND readout code only. Other artifacts have two timing reads per computed bit by count (AES 256/128, Simon32 64/32, ALU 12/6).",
+   "promotion_requirement": "Do not promote until the two-line readout and error-flag behavior are checked in all relevant artifacts."
+  },
+  {
+   "id": "M6b",
+   "derived_from": "M6",
+   "tier": "provisional",
+   "text": "If the two readings agree, an error flag is raised.",
+   "evidence": "static: confirmed by reading the AND readout code only. Other artifacts have two timing reads per computed bit by count (AES 256/128, Simon32 64/32, ALU 12/6).",
+   "promotion_requirement": "Do not promote until the two-line readout and error-flag behavior are checked in all relevant artifacts."
+  }
+ ],
+ "artifacts": {
+  "FLEXO-AND": {
+   "label": "AND",
+   "near_miss": [],
+   "input_bits": 2,
+   "output_bits": 1,
+   "behavior_facts": [
+    {
+     "id": "AND-B1",
+     "derived_from": "AND-B1",
+     "tier": "confirmed",
+     "text": "Output is 1 only when both inputs are 1, otherwise 0.",
+     "evidence": "repository verifier, 4 vectors",
+     "group": "and behavior"
+    }
+   ]
+  },
+  "FLEXO-XOR": {
+   "label": "XOR",
+   "near_miss": [],
+   "input_bits": 2,
+   "output_bits": 1,
+   "behavior_facts": [
+    {
+     "id": "XOR-B1",
+     "derived_from": "XOR-B1",
+     "tier": "confirmed",
+     "text": "Output is 1 exactly when the two inputs differ.",
+     "evidence": "repository verifier, 4 vectors",
+     "group": "xor behavior"
+    }
+   ]
+  },
+  "FLEXO-MUX": {
+   "label": "MUX",
+   "near_miss": [],
+   "input_bits": 3,
+   "output_bits": 1,
+   "behavior_facts": [
+    {
+     "id": "MUX-B1",
+     "derived_from": "MUX-B1",
+     "tier": "confirmed",
+     "text": "The third parameter selects between the first and second.",
+     "evidence": "repository verifier, 8 vectors",
+     "group": "selector"
+    },
+    {
+     "id": "MUX-B2",
+     "derived_from": "MUX-B2",
+     "tier": "confirmed",
+     "text": "Selector 0 returns the first parameter; selector 1 returns the second.",
+     "evidence": "repository verifier, 8 vectors",
+     "group": "selector"
+    }
+   ]
+  },
+  "FLEXO-SHA1-ROUND": {
+   "label": "SHA1_ROUND",
+   "near_miss": [
+    "SHA1_COMPRESSION"
+   ],
+   "input_bits": 192,
+   "output_bits": 160,
+   "behavior_facts": [
+    {
+     "id": "SHA-B1",
+     "derived_from": "SHA-B1",
+     "tier": "confirmed",
+     "text": "Uses the first state word rotated left by 5.",
+     "evidence": "source",
+     "group": "new first word"
+    },
+    {
+     "id": "SHA-B2",
+     "derived_from": "SHA-B2",
+     "tier": "confirmed",
+     "text": "Uses the choose function (b AND c) OR (NOT b AND d).",
+     "evidence": "source",
+     "group": "new first word"
+    },
+    {
+     "id": "SHA-B3a",
+     "derived_from": "SHA-B3",
+     "tier": "confirmed",
+     "text": "The new first word is the 32-bit modular sum of five terms: the rotated first word, the choose-function result, the fifth word, the message word and a round constant.",
+     "evidence": "source, 3 NIST vectors",
+     "group": "new first word"
+    },
+    {
+     "id": "SHA-B3b",
+     "derived_from": "SHA-B3",
+     "tier": "confirmed",
+     "text": "The round constant is 0x5A827999.",
+     "evidence": "source, 3 NIST vectors",
+     "group": "new first word"
+    },
+    {
+     "id": "SHA-B4a",
+     "derived_from": "SHA-B4",
+     "tier": "confirmed",
+     "text": "The second state word, rotated left by 30, becomes the new third word.",
+     "evidence": "source, vectors",
+     "group": "other words"
+    },
+    {
+     "id": "SHA-B4b",
+     "derived_from": "SHA-B4",
+     "tier": "confirmed",
+     "text": "The other words shift down one place: new second = old first, new fourth = old third, new fifth = old fourth.",
+     "evidence": "source, vectors",
+     "group": "other words"
+    },
+    {
+     "id": "SHA-B5",
+     "derived_from": "SHA-B5",
+     "tier": "confirmed",
+     "text": "Computes exactly one round.",
+     "evidence": "source",
+     "group": "round count"
+    }
+   ],
+   "open_questions": [
+    "SHA-1 has 64 timing reads, enough for 32 output bits, while the round returns 160. It is INFERRED that only the new first word is computed by the weird circuit and the other four words are ordinary moves and a rotation. Not confirmed in the disassembly."
+   ]
+  },
+  "FLEXO-AES-ROUND": {
+   "label": "AES_ROUND",
+   "near_miss": [
+    "AES_BLOCK"
+   ],
+   "input_bits": 256,
+   "output_bits": 128,
+   "behavior_facts": [
+    {
+     "id": "AES-B1",
+     "derived_from": "AES-B1",
+     "tier": "confirmed",
+     "text": "Applies the AES byte substitution to all 16 bytes.",
+     "evidence": "source, FIPS 197 vector",
+     "group": "transforms"
+    },
+    {
+     "id": "AES-B2",
+     "derived_from": "AES-B2",
+     "tier": "confirmed",
+     "text": "Applies the ShiftRows byte permutation.",
+     "evidence": "source, FIPS 197 vector",
+     "group": "transforms"
+    },
+    {
+     "id": "AES-B3",
+     "derived_from": "AES-B3",
+     "tier": "confirmed",
+     "text": "Applies MixColumns.",
+     "evidence": "source, FIPS 197 vector",
+     "group": "transforms"
+    },
+    {
+     "id": "AES-B4",
+     "derived_from": "AES-B4",
+     "tier": "confirmed",
+     "text": "XORs the result with the 16-byte second parameter (round key).",
+     "evidence": "source, FIPS 197 vector",
+     "group": "transforms"
+    },
+    {
+     "id": "AES-B5a",
+     "derived_from": "AES-B5",
+     "tier": "confirmed",
+     "text": "Computes exactly one full round.",
+     "evidence": "source",
+     "group": "round scope and key use"
+    },
+    {
+     "id": "AES-B5b",
+     "derived_from": "AES-B5",
+     "tier": "confirmed",
+     "text": "The key is used as given; no key schedule is computed.",
+     "evidence": "source",
+     "group": "round scope and key use"
+    }
+   ]
+  },
+  "FLEXO-SIMON32": {
+   "label": "SIMON_BLOCK",
+   "near_miss": [],
+   "input_bits": 96,
+   "output_bits": 32,
+   "behavior_facts": [
+    {
+     "id": "SIM-B1a",
+     "derived_from": "SIM-B1",
+     "tier": "confirmed",
+     "text": "Works on two 16-bit halves in a Feistel structure.",
+     "evidence": "source",
+     "group": "halves and byte order"
+    },
+    {
+     "id": "SIM-B1b",
+     "derived_from": "SIM-B1",
+     "tier": "confirmed",
+     "text": "The halves are loaded from and stored to memory big-endian.",
+     "evidence": "source",
+     "group": "halves and byte order"
+    },
+    {
+     "id": "SIM-B2",
+     "derived_from": "SIM-B2",
+     "tier": "confirmed",
+     "text": "Round function is (x rol 1 AND x rol 8) XOR (x rol 2).",
+     "evidence": "source",
+     "group": "round function and update"
+    },
+    {
+     "id": "SIM-B3a",
+     "derived_from": "SIM-B3",
+     "tier": "confirmed",
+     "text": "Each round sets the new x to y XOR f(x) XOR the round key.",
+     "evidence": "source",
+     "group": "round function and update"
+    },
+    {
+     "id": "SIM-B3b",
+     "derived_from": "SIM-B3",
+     "tier": "confirmed",
+     "text": "Each round sets the new y to the old x.",
+     "evidence": "source",
+     "group": "round function and update"
+    },
+    {
+     "id": "SIM-B4a",
+     "derived_from": "SIM-B4",
+     "tier": "confirmed",
+     "text": "Further round keys are expanded from four 16-bit key words.",
+     "evidence": "source",
+     "group": "key expansion"
+    },
+    {
+     "id": "SIM-B4b",
+     "derived_from": "SIM-B4",
+     "tier": "confirmed",
+     "text": "Key expansion uses a right rotation by 3.",
+     "evidence": "source",
+     "group": "key expansion"
+    },
+    {
+     "id": "SIM-B4c",
+     "derived_from": "SIM-B4",
+     "tier": "confirmed",
+     "text": "Key expansion uses a right rotation by 1.",
+     "evidence": "source",
+     "group": "key expansion"
+    },
+    {
+     "id": "SIM-B4d",
+     "derived_from": "SIM-B4",
+     "tier": "confirmed",
+     "text": "Key expansion XORs in the constant 3.",
+     "evidence": "source",
+     "group": "key expansion"
+    },
+    {
+     "id": "SIM-B4e",
+     "derived_from": "SIM-B4",
+     "tier": "confirmed",
+     "text": "Key expansion XORs in one bit per step from a constant bit sequence.",
+     "evidence": "source",
+     "group": "key expansion"
+    },
+    {
+     "id": "SIM-B5",
+     "derived_from": "SIM-B5",
+     "tier": "confirmed",
+     "text": "Performs 32 rounds.",
+     "evidence": "source default; all 4 vectors match the 32-round reference",
+     "group": "round count"
+    }
+   ]
+  },
+  "FLEXO-ALU": {
+   "label": "ALU",
+   "near_miss": [],
+   "input_bits": 14,
+   "output_bits": 6,
+   "behavior_facts": [
+    {
+     "id": "ALU-B1a",
+     "derived_from": "ALU-B1",
+     "tier": "confirmed",
+     "text": "Control bit 0 replaces the first operand with zero.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "operand zeroing and inversion"
+    },
+    {
+     "id": "ALU-B1b",
+     "derived_from": "ALU-B1",
+     "tier": "confirmed",
+     "text": "Control bit 2 replaces the second operand with zero.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "operand zeroing and inversion"
+    },
+    {
+     "id": "ALU-B2a",
+     "derived_from": "ALU-B2",
+     "tier": "confirmed",
+     "text": "Control bit 1 bitwise inverts the first operand.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "operand zeroing and inversion"
+    },
+    {
+     "id": "ALU-B2b",
+     "derived_from": "ALU-B2",
+     "tier": "confirmed",
+     "text": "Control bit 3 bitwise inverts the second operand.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "operand zeroing and inversion"
+    },
+    {
+     "id": "ALU-B2c",
+     "derived_from": "ALU-B2",
+     "tier": "confirmed",
+     "text": "Operand inversion is applied after the optional zeroing.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "operand zeroing and inversion"
+    },
+    {
+     "id": "ALU-B3",
+     "derived_from": "ALU-B3",
+     "tier": "confirmed",
+     "text": "Control bit 4 selects 4-bit addition (1) or bitwise AND (0).",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "operation select"
+    },
+    {
+     "id": "ALU-B4",
+     "derived_from": "ALU-B4",
+     "tier": "confirmed",
+     "text": "Control bit 5 inverts the result.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "output inversion"
+    },
+    {
+     "id": "ALU-B5",
+     "derived_from": "ALU-B5",
+     "tier": "confirmed",
+     "text": "Output bit 4 is set when the 4-bit result is zero.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "flags"
+    },
+    {
+     "id": "ALU-B6",
+     "derived_from": "ALU-B6",
+     "tier": "confirmed",
+     "text": "Output bit 5 equals the top bit of the 4-bit result.",
+     "evidence": "source (ALU.v, reference C), 67 vectors",
+     "group": "flags"
+    }
+   ]
+  }
+ },
+ "group_note": "`group` is used only by the secondary measure R1_grouped. Groups were drafted by an AI assistant after fact counts were known, before any trial, and need human review."
+}

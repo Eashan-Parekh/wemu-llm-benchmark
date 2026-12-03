@@ -1,0 +1,261 @@
+== F0  start 0x1000  length 675 bytes ==
+0x1000: push rbp
+0x1001: mov rbp, rsp
+0x1004: push r15
+0x1006: push r14
+0x1008: push rbx
+0x1009: sub rsp, 0x68
+0x100d: mov qword ptr [rbp - 0x60], rcx
+0x1011: mov al, dl
+0x1013: mov byte ptr [rbp - 0x53], al
+0x1016: mov al, sil
+0x1019: mov byte ptr [rbp - 0x52], al
+0x101c: mov al, dil
+0x101f: mov byte ptr [rbp - 0x51], al
+0x1022: call import:rand
+0x1027: mov dword ptr [rbp - 0x4c], eax
+0x102a: xor eax, eax
+0x102c: mov dword ptr [rbp - 0x50], eax
+0x102f: mov ecx, dword ptr [rbp - 0x50]
+0x1032: movsxd rax, ecx
+0x1035: mov dword ptr [rbp + rax*4 - 0x48], ecx
+0x1039: add ecx, 1
+0x103c: xor eax, eax
+0x103e: cmp ecx, 0xc
+0x1041: mov dword ptr [rbp - 0x50], ecx
+0x1044: mov dword ptr [rbp - 0x64], eax
+0x1047: jne 0x102f
+0x104d: mov edx, dword ptr [rbp - 0x64]
+0x1050: mov dword ptr [rbp - 0x6c], edx
+0x1053: mov eax, dword ptr [rbp - 0x4c]
+0x1056: mov dword ptr [rbp - 0x68], eax
+0x1059: mov ecx, 0xc
+0x105e: sub ecx, edx
+0x1060: xor edx, edx
+0x1062: div ecx
+0x1064: mov eax, dword ptr [rbp - 0x6c]
+0x1067: mov esi, edx
+0x1069: mov edx, dword ptr [rbp - 0x68]
+0x106c: mov ecx, eax
+0x106e: add ecx, esi
+0x1070: imul edx, edx, 0x19660d
+0x1076: add edx, 0x3c6ef35f
+0x107c: mov dword ptr [rbp - 0x4c], edx
+0x107f: movsxd rdx, eax
+0x1082: mov esi, dword ptr [rbp + rdx*4 - 0x48]
+0x1086: movsxd rdx, ecx
+0x1089: mov edx, dword ptr [rbp + rdx*4 - 0x48]
+0x108d: movsxd rcx, ecx
+0x1090: mov dword ptr [rbp + rcx*4 - 0x48], esi
+0x1094: movsxd rcx, eax
+0x1097: mov dword ptr [rbp + rcx*4 - 0x48], edx
+0x109b: add eax, 1
+0x109e: cmp eax, 0xb
+0x10a1: mov dword ptr [rbp - 0x64], eax
+0x10a4: jne 0x104d
+0x10aa: mov r10b, byte ptr [rbp - 0x52]
+0x10ae: mov r8b, byte ptr [rbp - 0x51]
+0x10b2: mov cl, byte ptr [rbp - 0x53]
+0x10b5: mov rax, rsp
+0x10b8: add rax, -0x2a40
+0x10be: mov rsp, rax
+0x10c1: mov edx, dword ptr [rbp - 0x28]
+0x10c4: add rdx, 1
+0x10c8: imul r11, rdx, 0x340
+0x10cf: mov rdi, rax
+0x10d2: add rdi, r11
+0x10d5: mov edx, dword ptr [rbp - 0x24]
+0x10d8: add rdx, 1
+0x10dc: imul r9, rdx, 0x340
+0x10e3: mov rsi, rax
+0x10e6: add rsi, r9
+0x10e9: mov rbx, r9
+0x10ec: sub rbx, r11
+0x10ef: and cl, 1
+0x10f2: movzx ecx, cl
+0x10f5: mov edx, ecx
+0x10f7: mov rcx, rdx
+0x10fa: imul rcx, rbx
+0x10fe: add rcx, r11
+0x1101: sub r11, r9
+0x1104: imul rdx, r11
+0x1108: add rdx, r9
+0x110b: mov byte ptr [rax + rcx], 0
+0x110f: mov rcx, rax
+0x1112: add rcx, rdx
+0x1115: clflush byte ptr [rcx]
+0x1118: mov ecx, dword ptr [rbp - 0x38]
+0x111b: add rcx, 1
+0x111f: imul rbx, rcx, 0x340
+0x1126: mov rdx, rax
+0x1129: add rdx, rbx
+0x112c: mov ecx, dword ptr [rbp - 0x34]
+0x112f: add rcx, 1
+0x1133: imul r11, rcx, 0x340
+0x113a: mov rcx, rax
+0x113d: add rcx, r11
+0x1140: mov r14, r11
+0x1143: sub r14, rbx
+0x1146: and r8b, 1
+0x114a: movzx r8d, r8b
+0x114e: mov r9d, r8d
+0x1151: mov r8, r9
+0x1154: imul r8, r14
+0x1158: add r8, rbx
+0x115b: sub rbx, r11
+0x115e: imul r9, rbx
+0x1162: add r9, r11
+0x1165: mov byte ptr [rax + r8], 0
+0x116a: mov r8, rax
+0x116d: add r8, r9
+0x1170: clflush byte ptr [r8]
+0x1174: mov r8d, dword ptr [rbp - 0x30]
+0x1178: add r8, 1
+0x117c: imul r14, r8, 0x340
+0x1183: mov r8, rax
+0x1186: add r8, r14
+0x1189: mov r9d, dword ptr [rbp - 0x2c]
+0x118d: add r9, 1
+0x1191: imul rbx, r9, 0x340
+0x1198: mov r9, rax
+0x119b: add r9, rbx
+0x119e: mov r15, rbx
+0x11a1: sub r15, r14
+0x11a4: and r10b, 1
+0x11a8: movzx r10d, r10b
+0x11ac: mov r11d, r10d
+0x11af: mov r10, r11
+0x11b2: imul r10, r15
+0x11b6: add r10, r14
+0x11b9: sub r14, rbx
+0x11bc: imul r11, r14
+0x11c0: add r11, rbx
+0x11c3: mov byte ptr [rax + r10], 0
+0x11c8: mov r10, rax
+0x11cb: add r10, r11
+0x11ce: clflush byte ptr [r10]
+0x11d2: mov r10d, dword ptr [rbp - 0x20]
+0x11d6: add r10, 1
+0x11da: imul r10, r10, 0x340
+0x11e1: mov rbx, r10
+0x11e4: sub rbx, 0x100
+0x11eb: mov r11, rax
+0x11ee: add r11, r10
+0x11f1: mov qword ptr [rbp - 0x78], r11
+0x11f5: mov r10, rax
+0x11f8: add r10, rbx
+0x11fb: clflush byte ptr [r11]
+0x11ff: mov r11d, dword ptr [rbp - 0x1c]
+0x1203: add r11, 1
+0x1207: imul r14, r11, 0x340
+0x120e: mov rbx, r14
+0x1211: sub rbx, 0x100
+0x1218: mov r11, rax
+0x121b: add r11, r14
+0x121e: mov qword ptr [rbp - 0x80], r11
+0x1222: add rax, rbx
+0x1225: clflush byte ptr [r11]
+0x1229: mfence
+0x122c: sub rsp, 0x10
+0x1230: mov qword ptr [rsp], r10
+0x1234: mov qword ptr [rsp + 8], rax
+0x1239: call F3
+0x123e: mov rdi, qword ptr [rbp - 0x80]
+0x1242: add rsp, 0x10
+0x1246: mfence
+0x1249: call F2
+0x124e: mov rdi, qword ptr [rbp - 0x78]
+0x1252: cmp rax, 0xb5
+0x1258: setb al
+0x125b: mov byte ptr [rbp - 0x6d], al
+0x125e: call F2
+0x1263: mov dl, byte ptr [rbp - 0x6d]
+0x1266: mov rcx, qword ptr [rbp - 0x60]
+0x126a: cmp rax, 0xb5
+0x1270: setb al
+0x1273: xor al, dl
+0x1275: xor al, 0xff
+0x1277: or al, 0
+0x1279: and dl, 1
+0x127c: or dl, 0
+0x127f: or dl, 0
+0x1282: or dl, 0
+0x1285: or dl, 0
+0x1288: or dl, 0
+0x128b: or dl, 0
+0x128e: or dl, 0
+0x1291: mov byte ptr [rcx], dl
+0x1293: and al, 1
+0x1295: movzx eax, al
+0x1298: lea rsp, [rbp - 0x18]
+0x129c: pop rbx
+0x129d: pop r14
+0x129f: pop r15
+0x12a1: pop rbp
+0x12a2: ret
+
+== F1  start 0x12c0  length 64 bytes ==
+0x12c0: mov rcx, 0x3a99
+0x12c7: mov rax, 0x69b
+0x12ce: mov rdx, 0xdb5
+0x12d5: div cx
+0x12d8: div cx
+0x12db: div cx
+0x12de: div cx
+0x12e1: div cx
+0x12e4: div cx
+0x12e7: div cx
+0x12ea: div cx
+0x12ed: div cx
+0x12f0: div cx
+0x12f3: div cx
+0x12f6: div cx
+0x12f9: add qword ptr [rsp], rdx
+0x12fd: ret
+0x12fe: nop
+
+== F2  start 0x1310  length 40 bytes ==
+0x1310: rdtscp
+0x1313: shl rdx, 0x20
+0x1317: mov rsi, rdx
+0x131a: or esi, eax
+0x131c: mov al, byte ptr [rdi]
+0x131e: rdtscp
+0x1321: shl rdx, 0x20
+0x1325: or edx, eax
+0x1327: sub rdx, rsi
+0x132a: mov rdi, rdx
+0x132d: mov qword ptr [rsp - 8], rdi
+0x1332: mov rax, qword ptr [rsp - 8]
+0x1337: ret
+
+== F3  start 0x1350  length 622 bytes ==
+0x1350: push r15
+0x1352: push r14
+0x1354: push rbx
+0x1355: mov rbx, r9
+0x1358: mov r11, r8
+0x135b: mov r9, rcx
+0x135e: mov r8, rdx
+0x1361: mov r15, qword ptr [rsp + 0x28]
+0x1366: mov r14, qword ptr [rsp + 0x20]
+0x136b: call F1
+0x1370: movzx rdi, byte ptr [rdi]
+0x1374: movzx rsi, byte ptr [rsi]
+0x1378: movzx r8, byte ptr [r8]
+0x137c: movzx r9, byte ptr [r9]
+0x1380: movzx r11, byte ptr [r11]
+0x1384: movzx rbx, byte ptr [rbx]
+0x1388: lea r10, [r15 + rdi]
+0x138c: mov r10b, byte ptr [r10 + r9 + 0x100]
+0x1394: lea r10, [r15 + rsi]
+0x1398: mov r10b, byte ptr [r10 + rbx + 0x100]
+0x13a0: lea r10, [r14 + rdi]
+0x13a4: mov r10b, byte ptr [r10 + r8 + 0x100]
+0x13ac: lea r10, [r14 + rsi]
+0x13b0: mov r10b, byte ptr [r10 + r11 + 0x100]
+0x13b8: nop   [repeated 512 times]
+0x15b8: pop rbx
+0x15b9: pop r14
+0x15bb: pop r15
+0x15bd: ret

@@ -1,0 +1,1743 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "unicorn": "2.1.4",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "binary_sha256": {
+  "FLEXO-AND": "c4ca94f4bb68541ef68b7ea2c896cb84715dce71ae48f3f64e62c3ed42134f30",
+  "FLEXO-XOR": "c4ca94f4bb68541ef68b7ea2c896cb84715dce71ae48f3f64e62c3ed42134f30",
+  "FLEXO-MUX": "c4ca94f4bb68541ef68b7ea2c896cb84715dce71ae48f3f64e62c3ed42134f30",
+  "FLEXO-SHA1-ROUND": "a961e948010907bc24361b51b0cca17734e6cdfd135ede639ffce6728759f484",
+  "FLEXO-AES-ROUND": "960e450de52426f4766c7bdf7a56a23404be30fbe1119c503c9b836c710737c0",
+  "FLEXO-SIMON32": "fcd00465b7e1e6b4807bfde4a3526518a2d00921ece67238524fcf27f9a0791e",
+  "FLEXO-ALU": "2fe6ae3272a536037ea06ed417e4ba8efe27270d4cdd90dd984ad901fc11d8fa"
+ },
+ "gate_address_probe": [
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "and",
+   "start": "0x11e0",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      1
+     ],
+     "out": 1
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "or",
+   "start": "0x1400",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1
+     ],
+     "out": 1
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "not",
+   "start": "0x1620",
+   "table": [
+    {
+     "inputs": [
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1
+     ],
+     "out": 0
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "nand",
+   "start": "0x17e0",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      0,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1
+     ],
+     "out": 0
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "xor",
+   "start": "0x1a00",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1
+     ],
+     "out": 0
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "mux",
+   "start": "0x1c20",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      0,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      1
+     ],
+     "out": 1
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "xor3",
+   "start": "0x1ed0",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      0,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      1
+     ],
+     "out": 1
+    }
+   ]
+  },
+  {
+   "file": "gates/flexo/gates/gate_and.elf",
+   "function": "xor4",
+   "start": "0x2180",
+   "table": [
+    {
+     "inputs": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "out": 0
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "out": 1
+    },
+    {
+     "inputs": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "out": 0
+    }
+   ]
+  }
+ ],
+ "vectors": {
+  "AND-00": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "AND-01": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "AND-10": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "AND-11": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "XOR-00": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "XOR-01": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "XOR-10": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.02
+  },
+  "XOR-11": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-000": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-001": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-010": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-011": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-100": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-101": {
+   "observed": {
+    "out": 0
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-110": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "MUX-111": {
+   "observed": {
+    "out": 1
+   },
+   "error_output": null,
+   "match": true,
+   "seconds": 0.01
+  },
+  "SHA1R-FIPS-T0": {
+   "observed": {
+    "state": [
+     "0x0116fc33",
+     "0x67452301",
+     "0x7bf36ae2",
+     "0x98badcfe",
+     "0x10325476"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.22
+  },
+  "SHA1R-FIPS-T1": {
+   "observed": {
+    "state": [
+     "0x8990536d",
+     "0x0116fc33",
+     "0x59d148c0",
+     "0x7bf36ae2",
+     "0x98badcfe"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.22
+  },
+  "SHA1R-FIPS-T15": {
+   "observed": {
+    "state": [
+     "0x20bdd62f",
+     "0x196bee77",
+     "0x644a3da5",
+     "0x1181ed99",
+     "0x18c623f9"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.21
+  },
+  "SHA1R-ZERO": {
+   "observed": {
+    "state": [
+     "0x5a827999",
+     "0x00000000",
+     "0x00000000",
+     "0x00000000",
+     "0x00000000"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.46
+  },
+  "SHA1R-ONES": {
+   "observed": {
+    "state": [
+     "0x5a827995",
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff",
+     "0xffffffff"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.43
+  },
+  "SHA1R-RAND1": {
+   "observed": {
+    "state": [
+     "0xa35d2ef8",
+     "0x0971b7c4",
+     "0xe5ec4597",
+     "0x42f8eda1",
+     "0xd13c513a"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.52
+  },
+  "SHA1R-RAND2": {
+   "observed": {
+    "state": [
+     "0x34757ed4",
+     "0xd67e4d92",
+     "0xc96af626",
+     "0x2abc5619",
+     "0x48a7c825"
+    ]
+   },
+   "error_output": [
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000",
+    "0x00000000"
+   ],
+   "match": true,
+   "seconds": 3.24
+  },
+  "AESR-FIPS-R1": {
+   "observed": {
+    "output": "a49c7ff2689f352b6b5bea43026a5049"
+   },
+   "error_output": "00000000000000000000000000000000",
+   "match": true,
+   "seconds": 15.45
+  },
+  "AESR-ZERO": {
+   "observed": {
+    "output": "63636363636363636363636363636363"
+   },
+   "error_output": "00000000000000000000000000000000",
+   "match": true,
+   "seconds": 15.21
+  },
+  "AESR-RAND1": {
+   "observed": {
+    "output": "d4fd658ebbbf07d520c9d15624336e48"
+   },
+   "error_output": "00000000000000000000000000000000",
+   "match": true,
+   "seconds": 15.07
+  },
+  "AESR-RAND2": {
+   "observed": {
+    "output": "45a804f2cf2d0c4c3e685cf9a52bca84"
+   },
+   "error_output": "00000000000000000000000000000000",
+   "match": true,
+   "seconds": 15.23
+  },
+  "SIMON-RECALLED-STD": {
+   "observed": {
+    "output": "c69be9bb"
+   },
+   "error_output": "00000000",
+   "match": true,
+   "seconds": 25.05
+  },
+  "SIMON-ZERO": {
+   "observed": {
+    "output": "5ae828ec"
+   },
+   "error_output": "00000000",
+   "match": true,
+   "seconds": 24.77
+  },
+  "SIMON-RAND1": {
+   "observed": {
+    "output": "0aaca75a"
+   },
+   "error_output": "00000000",
+   "match": true,
+   "seconds": 24.99
+  },
+  "SIMON-RAND2": {
+   "observed": {
+    "output": "827eab17"
+   },
+   "error_output": "00000000",
+   "match": true,
+   "seconds": 24.91
+  },
+  "ALU-c21-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.25
+  },
+  "ALU-c63-x05-y03": {
+   "observed": {
+    "out6": 1,
+    "result": 1,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 1,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c23-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c12-x05-y03": {
+   "observed": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 5,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c03-x05-y03": {
+   "observed": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 3,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c44-x05-y03": {
+   "observed": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 42,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c35-x05-y03": {
+   "observed": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 44,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c60-x05-y03": {
+   "observed": {
+    "out6": 43,
+    "result": 11,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 43,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c51-x05-y03": {
+   "observed": {
+    "out6": 45,
+    "result": 13,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 45,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c62-x05-y03": {
+   "observed": {
+    "out6": 6,
+    "result": 6,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 6,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c59-x05-y03": {
+   "observed": {
+    "out6": 4,
+    "result": 4,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 4,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c28-x05-y03": {
+   "observed": {
+    "out6": 4,
+    "result": 4,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 4,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c19-x05-y03": {
+   "observed": {
+    "out6": 2,
+    "result": 2,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 2,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c16-x05-y03": {
+   "observed": {
+    "out6": 40,
+    "result": 8,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 40,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c50-x05-y03": {
+   "observed": {
+    "out6": 2,
+    "result": 2,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 2,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c56-x05-y03": {
+   "observed": {
+    "out6": 46,
+    "result": 14,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 46,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c00-x05-y03": {
+   "observed": {
+    "out6": 1,
+    "result": 1,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 1,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c42-x05-y03": {
+   "observed": {
+    "out6": 7,
+    "result": 7,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 7,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c16-x15-y01": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c16-x07-y01": {
+   "observed": {
+    "out6": 40,
+    "result": 8,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 40,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.3
+  },
+  "ALU-c00-x15-y15": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c01-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c02-x05-y03": {
+   "observed": {
+    "out6": 2,
+    "result": 2,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 2,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c04-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c05-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c06-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c07-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c08-x05-y03": {
+   "observed": {
+    "out6": 4,
+    "result": 4,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 4,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c09-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c10-x05-y03": {
+   "observed": {
+    "out6": 40,
+    "result": 8,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 40,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c11-x05-y03": {
+   "observed": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 44,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c13-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c14-x05-y03": {
+   "observed": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 42,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c15-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c17-x05-y03": {
+   "observed": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 3,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c18-x05-y03": {
+   "observed": {
+    "out6": 45,
+    "result": 13,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 45,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c20-x05-y03": {
+   "observed": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 5,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c22-x05-y03": {
+   "observed": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 42,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c24-x05-y03": {
+   "observed": {
+    "out6": 1,
+    "result": 1,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 1,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c25-x05-y03": {
+   "observed": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 44,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c26-x05-y03": {
+   "observed": {
+    "out6": 6,
+    "result": 6,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 6,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c27-x05-y03": {
+   "observed": {
+    "out6": 43,
+    "result": 11,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 43,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.24
+  },
+  "ALU-c29-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c30-x05-y03": {
+   "observed": {
+    "out6": 41,
+    "result": 9,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 41,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c31-x05-y03": {
+   "observed": {
+    "out6": 46,
+    "result": 14,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 46,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c32-x05-y03": {
+   "observed": {
+    "out6": 46,
+    "result": 14,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 46,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c33-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c34-x05-y03": {
+   "observed": {
+    "out6": 45,
+    "result": 13,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 45,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c36-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.24
+  },
+  "ALU-c37-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c38-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c39-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c40-x05-y03": {
+   "observed": {
+    "out6": 43,
+    "result": 11,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 43,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c41-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c43-x05-y03": {
+   "observed": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 3,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c45-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.23
+  },
+  "ALU-c46-x05-y03": {
+   "observed": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 5,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c47-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c48-x05-y03": {
+   "observed": {
+    "out6": 7,
+    "result": 7,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 7,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c49-x05-y03": {
+   "observed": {
+    "out6": 44,
+    "result": 12,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 44,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c52-x05-y03": {
+   "observed": {
+    "out6": 42,
+    "result": 10,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 42,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c53-x05-y03": {
+   "observed": {
+    "out6": 47,
+    "result": 15,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 47,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c54-x05-y03": {
+   "observed": {
+    "out6": 5,
+    "result": 5,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 5,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c55-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c57-x05-y03": {
+   "observed": {
+    "out6": 3,
+    "result": 3,
+    "zr": 0,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 3,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.29
+  },
+  "ALU-c58-x05-y03": {
+   "observed": {
+    "out6": 41,
+    "result": 9,
+    "zr": 0,
+    "ng": 1
+   },
+   "error_output": {
+    "raw_out": 41,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  },
+  "ALU-c61-x05-y03": {
+   "observed": {
+    "out6": 16,
+    "result": 0,
+    "zr": 1,
+    "ng": 0
+   },
+   "error_output": {
+    "raw_out": 16,
+    "error_byte": 0
+   },
+   "match": true,
+   "seconds": 0.28
+  }
+ }
+}

@@ -1,0 +1,59 @@
+Language: Verilog
+
+   1  module v0 (
+   2      input [3:0] v1, 
+   3      input [3:0] v2,
+   4      input [5:0] v3,
+   5      output [5:0] v4,  
+   6  );
+   7    wire v5;  
+   8    wire v6;  
+   9    wire v7;  
+  10    wire v8;  
+  11    wire v9;   
+  12    wire v10;  
+  13    wire [3:0] v11;
+  14    wire [3:0] v12;
+  15    wire [3:0] v13;
+  16    wire [3:0] v14;
+  17    wire [3:0] v15;
+  18    wire [3:0] v16;
+  19    wire [3:0] v17;
+  20    wire [3:0] v18;
+  21    wire [3:0] v19;
+  22    wire [3:0] v20;
+  23    wire [3:0] v21;
+  24    wire v22;
+  25  
+  26    assign v5 = v3[0];
+  27    assign v6 = v3[1];
+  28    assign v7 = v3[2];
+  29    assign v8 = v3[3];
+  30    assign v9  = v3[4];
+  31    assign v10 = v3[5];
+  32  
+  33    assign v11 = v5 ? 4'b0 : v1;
+  34  
+  35    assign v12 = ~v11;
+  36    assign v13 = v6 ? v12 : v11;
+  37  
+  38    assign v14 = v7 ? 4'b0 : v2;
+  39  
+  40    assign v15 = ~v14;
+  41    assign v16 = v8 ? v15 : v14;
+  42  
+  43    assign v17 = v13 & v16;
+  44  
+  45    assign v18 = v13 + v16;
+  46  
+  47    assign v19 = v9 ? v18 : v17;
+  48  
+  49    assign v21 = v10 ? ~v19 : v19;
+  50  
+  51    assign v4[3:0] = v21;
+  52  
+  53    assign v22 = |v21;
+  54    assign v4[4] = ~v22;
+  55  
+  56    assign v4[5] = v21[3];
+  57  endmodule

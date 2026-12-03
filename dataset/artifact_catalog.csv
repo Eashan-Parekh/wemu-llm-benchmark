@@ -1,0 +1,26 @@
+artifact_id,framework,operation,binary_path,emulator_wrapper,active_test_status,verification_notes
+FLEXO-AND,Flexo,AND,src/gates/flexo/gates/gate_and.elf,emulate_flexo_and,Passed,Emulator test passed
+FLEXO-OR,Flexo,OR,src/gates/flexo/gates/gate_or.elf,emulate_flexo_or,Passed,Emulator test passed
+FLEXO-NOT,Flexo,NOT,src/gates/flexo/gates/gate_not.elf,emulate_flexo_not,Passed,Emulator test passed
+FLEXO-NAND,Flexo,NAND,src/gates/flexo/gates/gate_nand.elf,emulate_flexo_nand,Passed,Emulator test passed
+FLEXO-XOR,Flexo,XOR,src/gates/flexo/gates/gate_xor.elf,emulate_flexo_xor,Passed,Emulator test passed
+FLEXO-XOR3,Flexo,3-input XOR,src/gates/flexo/gates/gate_xor3.elf,emulate_flexo_xor3,Passed,Emulator test passed
+FLEXO-XOR4,Flexo,4-input XOR,src/gates/flexo/gates/gate_xor4.elf,emulate_flexo_xor4,Passed,Emulator test passed
+FLEXO-MUX,Flexo,MUX,src/gates/flexo/gates/gate_mux.elf,emulate_flexo_mux,Passed,Emulator test passed
+FLEXO-ADDER,Flexo,Adder,src/gates/flexo/arithmetic/adder.elf,"emulate_flexo_adder8; emulate_flexo_adder16; emulate_flexo_adder32",Passed,Three wrapper configurations passed emulator tests
+FLEXO-SHA1-ROUND,Flexo,SHA-1 round,src/gates/flexo/sha1/sha1_round.elf,emulate_flexo_sha1_round,Passed,Emulator test passed
+FLEXO-AES-ROUND,Flexo,AES round,src/gates/flexo/aes/aes_round-16.elf,emulate_flexo_aes_round,Passed,Emulator test passed
+FLEXO-SIMON32,Flexo,Simon32,src/gates/flexo/simon/simon32-14.elf,emulate_flexo_simon32,Passed,Emulator test passed
+FLEXO-ALU,Flexo,ALU,src/gates/flexo/alu/ALU-2.elf,emulate_flexo_alu,Passed,One active emulator test case
+FLEXO-SHA1-2BLOCKS,Flexo,SHA-1 two blocks,src/gates/flexo/sha1/sha1_2blocks-6.elf,emulate_flexo_sha1_2blocks,Disabled,Test is present but disabled
+FLEXO-AES-BLOCK,Flexo,AES block,src/gates/flexo/aes/aes_block-10.elf,emulate_flexo_aes_block,Disabled,Test is present but disabled
+FLEXO-GATES,Flexo,Combined gates binary,src/gates/flexo/gates.elf,,Unknown,No individual wrapper identified yet
+FLEXO-SHA1-BROKEN,Flexo,Broken SHA-1 round variant,src/gates/flexo/sha1/sha1_round_broken.elf,,Not tested,Separate binary; relationship to working SHA-1 round needs investigation
+GITM-ASSIGN,GITM,Assignment,src/gates/gitm/main_assign.elf,emulate_gitm_assign,Passed,Emulator test passed
+GITM-AND,GITM,AND,src/gates/gitm/main_and.elf,emulate_gitm_and,Passed,Emulator test passed
+GITM-OR,GITM,OR,src/gates/gitm/main_or.elf,emulate_gitm_or,Passed,Emulator test passed
+GITM-NOT,GITM,NOT,src/gates/gitm/main_not.elf,emulate_gitm_not,Passed,Emulator test passed
+GITM-NAND,GITM,NAND,src/gates/gitm/main_nand.elf,emulate_gitm_nand,Passed,Emulator test passed
+GITM-MUX,GITM,MUX,src/gates/gitm/main_mux.elf,emulate_gitm_mux,Passed,Emulator test passed
+GITM-XOR,GITM,XOR,src/gates/gitm/main_xor.elf,emulate_gitm_xor,Passed,Emulator test passed
+GITM-AND-TIMING,GITM,AND timing artifact,src/gates/gitm/and_timing.elf,,Unknown,Auxiliary binary; role needs investigation
